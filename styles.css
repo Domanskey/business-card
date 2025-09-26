@@ -1,0 +1,39 @@
+body {
+    min-height: 100vh;
+    background: #2ec4ff;
+    background: linear-gradient(90deg,rgba(46, 196, 255, 1) 0%, rgba(87, 199, 133, 1) 51%, rgba(237, 221, 83, 1) 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.card {
+    background-color: #F8F8F8;
+    border-radius: 16px;
+    padding: 32px;
+}
+
+.card__description {
+    line-height: 22px;
+    margin: 0;
+}
+
+.card__link {
+    color: #E206B2;
+    text-decoration: none;
+}
+
+.card__name {
+    font-size: 36px;
+    font-weight: 400;
+    margin: 0;
+}
+
+.card__position {
+    font-style: italic;
+    font-size: 18px;
+    margin:0;
+    color: #545454;
+}
